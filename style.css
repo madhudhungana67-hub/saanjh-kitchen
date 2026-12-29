@@ -122,3 +122,15 @@ footer b{letter-spacing:1.4px}
 *,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 .reveal,.back{opacity:1;transform:none}
 }
+@media(min-width:741px) and (max-height:800px){
+.hero{min-height:max(625px,100svh)}
+header{height:85px}
+.intro{padding:20px 0}
+h1{margin:15px 0 20px;font-size:clamp(78px,min(9vw,14vh),110px)}
+.intro p{margin-bottom:20px}
+.rail{padding-bottom:22px}
+}
+@media(max-width:740px){
+.rail{position:relative}
+.rail:before{content:'';position:absolute;inset:-65px -6vw 0;background:linear-gradient(transparent,#0b0604ca);z-index:-1}
+}
